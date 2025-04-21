@@ -1,6 +1,8 @@
 - Can be selected using the dropdown in the top toolbar
 - When selected, pixel measurements are converted to µm
 - The spore image and calibration image must be the same resolution for the calibration to be valid
+  - The start image is a 2258x1270 image under 40x scaled down to 960x540
+  - Therefore, applying a 40x calibration to the start image is invalid
 - Stored in the browser's local storage
 - Can be deleted via browser controls or the trashcan
 ![image](https://github.com/user-attachments/assets/634f67b5-fca2-471a-bf01-6f681410cce4)
