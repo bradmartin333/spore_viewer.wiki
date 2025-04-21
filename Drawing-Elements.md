@@ -17,7 +17,7 @@
 1. Left click on one corner of a feature
 1. Move mouse and left click on the other corner of the feature
 1. Enter the known measurement
-![image](https://github.com/user-attachments/assets/5e7d1ffc-b868-495d-be55-11364939cf2b)
+![image](https://github.com/user-attachments/assets/4e859ca4-37aa-4c39-b79e-9f77321e6e44)
 1. Enter a name for the calibration (Like 40x)
 
 For more information, see [Calibration](https://github.com/bradmartin333/spore_viewer/wiki/Calibration)
