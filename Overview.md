@@ -8,5 +8,5 @@ button to open an image for viewing.
 
 Use the mouse wheel to zoom. Click and drag to pan.
 
-Right click a place on the canvas without [drawing elements](https://github.com/bradmartin333/spore_viewer/wiki/Drawing-Elements) to see the context menu.
+Right click a place on the canvas without [Drawing Elements](https://github.com/bradmartin333/spore_viewer/wiki/Drawing-Elements) to see the context menu.
 You can save the current state of the canvas via the context menu.
