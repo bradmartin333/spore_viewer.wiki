@@ -1,4 +1,5 @@
 - Can be selected using the dropdown in the top toolbar
+![image](https://github.com/user-attachments/assets/a25def18-dc5d-4d9b-bc4a-c7c459f53f0a)
 - When selected, pixel measurements are converted to µm
 - The spore image and calibration image must be the same resolution for the calibration to be valid
   - The start image is a 2258x1270 image under 40x scaled down to 960x540
