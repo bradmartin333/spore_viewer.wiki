@@ -6,6 +6,8 @@ Click the
 ![openImage](https://github.com/user-attachments/assets/765bd108-c00a-4f75-9f97-561555142cb7)
 button to open an image for viewing.
 
+Reopen the image to clear the canvas.
+
 Use the mouse wheel to zoom. Click and drag to pan.
 
 Right click a place on the canvas without [Drawing Elements](https://github.com/bradmartin333/spore_viewer/wiki/Drawing-Elements) to see the context menu.
